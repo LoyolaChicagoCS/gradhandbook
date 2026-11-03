@@ -10,6 +10,19 @@ Timeline and Overview
 
 The MS in Computer Science, MS in Software Engineering and MS in Information Technology degrees comprise 30 credit hours, typically completed over the course of 1-2 years.
 
+
+Accelerated Master's Pathway
+=========================
+
+Loyola's AMP program allows undergrads who complete their degree at Loyola to begin graduate coursework during their senior year. Students may count up to 12 graduate-level credits toward both bachelor’s and master’s degrees.
+
+Outside the AMP program, students generally take 300-level courses during their senior year.
+The AMP program allows students to take 400-level courses that would apply to both the BS and MS degrees.
+
+1. Students should apply to the AMP program during their Junior year.
+2. Students should enroll in a total of 12 credits of 400-level courses during their senior year that apply both to their bachelor's and master's degrees. For example, COMP 479 (machine learning) would apply to both the BS and MS degrees. 
+3. After graduation, AMP students will be enrolled in the MS program, and they should finish the degree by taking the remaining 18 credits of 400-level coursework, which can usually be done in one year.
+
 Foundation Courses
 ======================
 
