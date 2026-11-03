@@ -23,6 +23,12 @@ The AMP program allows students to take 400-level courses that would apply to bo
 2. Students should enroll in a total of 12 credits of 400-level courses during their senior year that apply both to their bachelor's and master's degrees. For example, COMP 479 (machine learning) would apply to both the BS and MS degrees. 
 3. After graduation, AMP students will be enrolled in the MS program, and they should finish the degree by taking the remaining 18 credits of 400-level coursework, which can usually be done in one year.
 
+Eligibility
+-----------
+
+Any undergraduate student at Loyola, regardless of major, is eligible to be admitted into the Computer Science AMP. Students who have not taken basic Computer Science curriculum (programming courses COMP 170/271/272 and others) may need to take foundation courses in the department to prepare for the graduate-level curriculum (discussed in the following section).
+
+
 Foundation Courses
 ======================
 
