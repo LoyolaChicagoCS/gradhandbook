@@ -149,7 +149,7 @@ Advisors will submit a short evaluation of each student to the Graduate Program 
 Prior Coursework and Transfer Credits
 =========================================
 
-With approval from the graduate committee, credits taken prior to enrolling in the PhD program may be counted toward the 21 credits of MS level coursework.
+With approval from the graduate committee, up to 6 credits taken prior to enrolling in the PhD program may be counted toward the 21 credits of MS level coursework.
 Students who intend to use prior coursework to satisfy the 21 credits of MS level coursework must petition the graduate committee with a written document that details the specific transfer courses they wish to apply to the requirement.
 The written petition should include a syllabus from each course to be applied to the MS level requirements if the course was taken at a different institution along with a clear explanation of which course will apply to which MS requirement.
 
